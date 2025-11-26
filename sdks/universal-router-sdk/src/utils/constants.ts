@@ -410,6 +410,20 @@ export const CHAIN_CONFIGS: { [key: number]: ChainConfig } = {
       },
     }
   },
+  [143]: {
+    weth: '0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A',
+    routerConfigs: {
+      [UniversalRouterVersion.V1_2]: {
+        address: '0x88aD42DB2CA24273a0F24084F04C8c33e7f7cca7',
+        creationBlock: 37781003,
+      },
+      //Research whether v2 was deploy or just v1.2
+      [UniversalRouterVersion.V2_0]: {
+        address: '0x88aD42DB2CA24273a0F24084F04C8c33e7f7cca7',
+        creationBlock: 37781003,
+      },
+    }
+  },
 }
 
 export const UNIVERSAL_ROUTER_ADDRESS = (version: UniversalRouterVersion, chainId: number): string => {

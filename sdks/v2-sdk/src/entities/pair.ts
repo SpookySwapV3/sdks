@@ -58,8 +58,8 @@ export class Pair {
       tokenAmounts[0].currency.chainId,
       Pair.getAddress(tokenAmounts[0].currency, tokenAmounts[1].currency, factoryAddress, initHashCode),
       18,
-      'spLP',
-      'Spooky lp'
+      'yowieLP',
+      'Yowie V2 LP'
     )
     this.tokenAmounts = tokenAmounts as [CurrencyAmount<Token>, CurrencyAmount<Token>]
   }

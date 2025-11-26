@@ -37,4 +37,5 @@ export const WETH9: { [chainId: number]: Token } = {
   48815: new Token(48815, '0xc9cB60b2635A1e2518B37Cb632C973e54C5AB3fF', 18, 'WBTC', 'Wrapped Bitcoin'),
   146: new Token(146, '0x039e2fB66102314Ce7b64Ce5Ce3E5183bc94aD38', 18, 'wS', 'Wrapped Sonic'),
   2345: new Token(2345, '0xbC10000000000000000000000000000000000000', 18, 'WGBTC', 'Wrapped Goat Bitcoin'),
+  [143]: new Token(143, '0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A', 18, 'WMON', 'Wrapped Monad'),
 }

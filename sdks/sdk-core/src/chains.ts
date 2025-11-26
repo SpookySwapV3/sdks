@@ -32,7 +32,8 @@ export enum ChainId {
   SONIC_TESTNET = 64165,
   GOAT_TESTNET = 48815,
   SONIC = 146,
-  GOAT = 2345
+  GOAT = 2345,
+  MONAD = 143
 }
 
 export const SUPPORTED_CHAINS = [
@@ -67,7 +68,8 @@ export const SUPPORTED_CHAINS = [
   ChainId.SONIC_TESTNET,
   ChainId.GOAT_TESTNET,
   ChainId.SONIC,
-  ChainId.GOAT
+  ChainId.GOAT,
+  ChainId.MONAD
 ] as const
 export type SupportedChainsType = (typeof SUPPORTED_CHAINS)[number]
 
@@ -88,5 +90,6 @@ export enum NativeCurrencyName {
   SONIC_TESTNET = 'S',
   GOAT_TESTNET = 'BTC',
   SONIC = 'S',
-  GOAT = 'BTC'
+  GOAT = 'BTC',
+  MONAD = 'MON'
 }

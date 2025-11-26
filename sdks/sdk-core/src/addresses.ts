@@ -65,6 +65,7 @@ export const V2_FACTORY_ADDRESSES: AddressMap = {
   [ChainId.GOAT_TESTNET]: '0xEE4bC42157cf65291Ba2FE839AE127e3Cc76f741',
   [ChainId.SONIC]: '0xEE4bC42157cf65291Ba2FE839AE127e3Cc76f741',
   [ChainId.GOAT]: '0x7928a2c48754501f3a8064765ECaE541daE5c3E6',
+  [ChainId.MONAD]: '0xFefdf9234E29Dc435D5D04ebe425a0c70d2a1824',
 }
 
 export const V2_FACTORY_INIT_HASH: AddressMap = {
@@ -77,6 +78,7 @@ export const V2_FACTORY_INIT_HASH: AddressMap = {
   [ChainId.GOAT_TESTNET]: '0xc0a4478c7d7a8e51439185380bd1914dea14c12086db861090a5dc8d11b4e95b',
   [ChainId.SONIC]: '0xc0a4478c7d7a8e51439185380bd1914dea14c12086db861090a5dc8d11b4e95b',
   [ChainId.GOAT]: '0xc676186d64de0863f017cfb92a90a1881bb55422d0d71ba20829255613d5054e',
+  [ChainId.MONAD]: '0xdaa7dd0db41ab7a4b010a93ab533117bd7c3deb1cd30886e67c1b5aabb59e627',
 }
 
 /**
@@ -103,7 +105,7 @@ export const V2_ROUTER_ADDRESSES: AddressMap = {
   [ChainId.GOAT_TESTNET]: '0x6f29913E84f693F48E9576465589b778030345A2',
   [ChainId.SONIC]: '0xa6AD18C2aC47803E193F75c3677b14BF19B94883',
   [ChainId.GOAT]: '0x01F73EA0c165aa65B959D0c7924e6e240Df4F9Bf',
-
+  [ChainId.MONAD]: '0xd2BE3aD05b57D03af232969a85076c2059Bbd93c',
 }
 
 // Networks that share most of the same addresses i.e. Mainnet, Goerli, Optimism, Arbitrum, Polygon
@@ -404,6 +406,17 @@ const GOAT_ADDRESSES: ChainAddresses = {
   mixedRouteQuoterV1Address: '0x81A310EBE6FD067c8020a51FCA5c851227B51C0d',
 }
 
+const MONAD_ADDRESSES: ChainAddresses = {
+  v3CoreFactoryAddress: '0x0057CB6fE6a312AC29d60256299F2De425Af734d',
+  multicallAddress: '0xaeE05d74c00c8aFCe2A39496FE22cEA3c7Adbc11',
+  tickLensAddress: '0x07F004c39b5628107860574F30902A995824f486',
+  nonfungiblePositionManagerAddress: '0x40F70B72796C30f355dF859B2c8F94f18c38AdF8',
+  v3MigratorAddress: '0x82Bc9D9096b18E672f4d864be5a0333FB6958155',
+  quoterAddress: '0xDfb63F08a4bF4dE6bC0f169c03febcB3C7B6Ec61',
+  swapRouter02Address: '0xaa155F0Ee6855D0227BBCFa218930196ef09910B',
+  mixedRouteQuoterV1Address: '0x81A310EBE6FD067c8020a51FCA5c851227B51C0d',
+}
+
 
 export const CHAIN_TO_ADDRESSES_MAP: Record<SupportedChainsType, ChainAddresses> = {
   [ChainId.MAINNET]: MAINNET_ADDRESSES,
@@ -438,6 +451,7 @@ export const CHAIN_TO_ADDRESSES_MAP: Record<SupportedChainsType, ChainAddresses>
   [ChainId.GOAT_TESTNET]: GOAT_TESTNET_ADDRESSES,
   [ChainId.SONIC]: SONIC_ADDRESSES,
   [ChainId.GOAT]: GOAT_ADDRESSES,
+  [ChainId.MONAD]: MONAD_ADDRESSES,
 }
 
 /* V3 Contract Addresses */

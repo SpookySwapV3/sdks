@@ -10,6 +10,7 @@ export const SONIC_TESTNET_PERMIT2_ADDRESS = '0xc67ED70B32D14EcDdb7d279b9A8D50d0
 export const GOAT_TESTNET_PERMIT2_ADDRESS = '0x7928a2c48754501f3a8064765ECaE541daE5c3E6'
 export const SONIC_PERMIT2_ADDRESS = '0x981ef1F1644715AE797434DE4C0aaD16e6162723'
 export const GOAT_PERMIT2_ADDRESS = '0x000000000022D473030F116dDEE9F6B43aC78BA3'
+export const MONAD_PERMIT2_ADDRESS = '0x000000000022D473030F116dDEE9F6B43aC78BA3'
 
 export function permit2Address(chainId?: number): string {
   switch (chainId) {
@@ -31,6 +32,8 @@ export function permit2Address(chainId?: number): string {
       return SONIC_PERMIT2_ADDRESS
     case 2345:
       return GOAT_PERMIT2_ADDRESS
+    case 143:
+      return MONAD_PERMIT2_ADDRESS
     default:
       return PERMIT2_ADDRESS
   }
